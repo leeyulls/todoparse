@@ -13,7 +13,10 @@ python -m unittest test_todoparse.py
 ```
 
 ## Need the Full Offline ClientOps & SOW Workbench ($17)?
-Get the multi-module offline HTML workbench (Client Portfolio Hub, Printable A4 SOW Builder, Meeting Action Extractor, Scope-Creep Ledger, Local Auto-Save + JSON Backup/Restore, and EN/KR UI) on Gumroad — link will be updated upon store release.
+Get the multi-module offline HTML workbench (Client Portfolio Hub, Printable A4 SOW Builder, Meeting Action Extractor, Scope-Creep Ledger, Local Auto-Save + JSON Backup/Restore, and EN/KR UI):
+- Gumroad ($17): https://jjht77user.gumroad.com/l/lsawwg
+- Itch.io ($17): https://leeyullsstudio.itch.io/offline-clientops-sow-workbench
 
 ## License
 MIT
+
